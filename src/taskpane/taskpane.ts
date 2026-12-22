@@ -310,7 +310,7 @@ function updateModelDropdown(provider: string, currentModel?: string): void {
   if (currentModel) {
     modelSelect.value = currentModel;
   } else {
-    modelSelect.value = provider === 'deepseek' ? 'deepseek-flash' : 'gemini-flash-lite-latest';
+    modelSelect.value = provider === 'deepseek' ? 'deepseek-flash' : 'gemini-helium';
   }
 }
 
@@ -1890,7 +1890,7 @@ Office.onReady((info) => {
     $('btn-save-settings')?.addEventListener('click', () => {
       const provider = ($('settings-provider') as HTMLSelectElement)?.value as 'gemini' | 'deepseek' || 'gemini';
       const apiKey = ($('settings-api-key') as HTMLInputElement)?.value?.trim() || '';
-      const model = ($('settings-model') as HTMLSelectElement)?.value || (provider === 'deepseek' ? 'deepseek-flash' : 'gemini-flash-latest');
+      const model = ($('settings-model') as HTMLSelectElement)?.value || (provider === 'deepseek' ? 'deepseek-flash' : 'gemini-helium');
       const tone = ($('settings-tone') as HTMLSelectElement)?.value || 'professional';
       const summaryStyle = ($('settings-summary-style') as HTMLSelectElement)?.value || 'bullets';
       const replyStyle = ($('settings-reply-style') as HTMLSelectElement)?.value || 'match-original';

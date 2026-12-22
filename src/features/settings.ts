@@ -111,7 +111,7 @@ const DEFAULT_SETTINGS: AIComposeSettings = {
   geminiApiKey: "",
   deepseekApiKey: "",
   apiKey: "",
-  defaultModel: "gemini-flash-lite-latest",
+  defaultModel: "gemini-helium",
   defaultTone: "professional",
   defaultSummaryStyle: "bullets",
   defaultLanguage: "Chinese (Simplified)",

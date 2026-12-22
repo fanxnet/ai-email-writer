@@ -27,7 +27,7 @@ export interface GenerateOptions {
   topP?: number;
   /** Top-K sampling. Default: 40 */
   topK?: number;
-  /** Which Gemini model to use. Default: user's saved setting or 'gemini-flash-lite-latest' */
+  /** Which Gemini model to use. Default: user's saved setting or 'gemini-helium' */
   model?: string;
   /** Override the adaptive request timeout (ms). */
   timeoutMs?: number;
@@ -46,7 +46,7 @@ export interface GenerateJsonOptions {
   temperature?: number;
   /** Maximum number of tokens in the response. Default: 4096 */
   maxOutputTokens?: number;
-  /** Which Gemini model to use. Default: user's saved setting or 'gemini-flash-lite-latest' */
+  /** Which Gemini model to use. Default: user's saved setting or 'gemini-helium' */
   model?: string;
   /** System instruction for the model. */
   systemInstruction?: string;
@@ -98,7 +98,7 @@ export { Type };
 // ---------------------------------------------------------------------------
 
 /** Fallback model when no user setting is available. */
-const FALLBACK_MODEL = 'gemini-flash-lite-latest';
+const FALLBACK_MODEL = 'gemini-helium';
 
 const DEFAULT_TEMPERATURE = 1.0;
 const DEFAULT_MAX_OUTPUT_TOKENS = 5120;
