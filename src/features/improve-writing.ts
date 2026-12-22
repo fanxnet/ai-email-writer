@@ -23,7 +23,9 @@ export type ImprovementFocus =
   | 'fix_grammar'
   | 'improve_clarity'
   | 'make_concise'
-  | 'make_professional';
+  | 'make_professional'
+  | 'make_friendly'
+  | 'make_serious';
 
 export interface ImproveOptions {
   focus: ImprovementFocus;
@@ -46,6 +48,8 @@ const FOCUS_LABELS: Record<ImprovementFocus, string> = {
   improve_clarity: 'Improve clarity and readability',
   make_concise: 'Make the text more concise — remove unnecessary words',
   make_professional: 'Make the tone more professional and polished',
+  make_friendly: 'Make the tone gentle and friendly',
+  make_serious: 'Make the tone direct and serious',
 };
 
 // ---------------------------------------------------------------------------
