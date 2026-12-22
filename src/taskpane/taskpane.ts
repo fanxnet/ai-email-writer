@@ -294,10 +294,10 @@ function updateModelDropdown(provider: string, currentModel?: string): void {
         { value: 'deepseek-v4-pro', text: 'deepseek-v4-pro' }
       ]
     : [
-        { value: 'gemini-3.8-flash', text: 'gemini-3.8-flash' },
+        { value: 'gemini-helium', text: 'gemini-helium' },
         { value: 'gemini-flash-latest', text: 'gemini-flash-latest' },
         { value: 'gemini-flash-lite-latest', text: 'gemini-flash-lite-latest' },
-        { value: 'gemini-3.1-pro', text: 'gemini-3.1-pro' }
+        { value: 'gemini-4-neon', text: 'gemini-4-neon' }
       ];
 
   models.forEach(m => {
