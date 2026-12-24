@@ -48,8 +48,8 @@ const FOCUS_LABELS: Record<ImprovementFocus, string> = {
   improve_clarity: 'Improve clarity and readability',
   make_concise: 'Make the text more concise — remove unnecessary words',
   make_professional: 'Make the tone more professional and polished',
-  make_friendly: 'Make the tone gentle and friendly',
-  make_serious: 'Make the tone direct and serious',
+  make_friendly: 'Make the tone polite, friendly and diplomatic',
+  make_serious: 'Make the tone direct, firm and serious',
 };
 
 // ---------------------------------------------------------------------------
